@@ -1,1 +1,1 @@
-Welcome to the Zopo-App wiki! Zopo has nothin literal meaning itself ...it's just a funny name by the author and inventor of this platform. Zopo will run in every environment and it will make the world more open and user friendly.
+Welcome to the Zopo-App wiki! Zopo has nothing literal meaning itself ...it's just a funny name by the author and inventor of this platform. Zopo will run in every environment and it will make the world more open and user friendly.
